@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://t0d524qhswj6"]
+
+[ext_resource type="PackedScene" uid="uid://dmck4bfgiix4d" path="res://scenes/CURSOR.tscn" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://daijjkm841t15" path="res://res/img/maintext.png" id="2_ouk20"]
+[ext_resource type="Texture2D" uid="uid://dmicjjbyr6ch8" path="res://res/img/X.png" id="4_4hy44"]
+[ext_resource type="Script" uid="uid://m5ijoeo1w0k" path="res://res/scripts/button.gd" id="4_v86rl"]
+[ext_resource type="AudioStream" uid="uid://breqqmlq38hyk" path="res://res/music/Bad dream-menu.mp3" id="4_ytr4m"]
+[ext_resource type="Texture2D" uid="uid://crbm16btskalp" path="res://res/img/button-1.png" id="5_g3eks"]
+[ext_resource type="Texture2D" uid="uid://b1d1542ihi8gr" path="res://res/img/button-2.png" id="6_v86rl"]
+[ext_resource type="Texture2D" uid="uid://dqppr3a7ex4bv" path="res://play.png" id="8_13sgg"]
+[ext_resource type="Texture2D" uid="uid://b4xwbhqps2fav" path="res://res/SFX/settings.png" id="9_i6lef"]
+[ext_resource type="Texture2D" uid="uid://rmttyeyl1lby" path="res://quit.png" id="10_70i5f"]
+
+[node name="Node2D" type="Node2D" unique_id=2059196961]
+
+[node name="Maintext" type="Sprite2D" parent="." unique_id=257778249]
+position = Vector2(579, 114)
+scale = Vector2(0.22932245, 0.24589047)
+texture = ExtResource("2_ouk20")
+
+[node name="quit" type="TextureButton" parent="." unique_id=1873165360]
+offset_left = 400.0
+offset_top = 330.0
+offset_right = 765.0
+offset_bottom = 418.0
+texture_normal = ExtResource("5_g3eks")
+texture_hover = ExtResource("6_v86rl")
+ignore_texture_size = true
+stretch_mode = 4
+script = ExtResource("4_v86rl")
+
+[node name="Quit" type="Sprite2D" parent="quit" unique_id=969202114]
+position = Vector2(183.5, 35.50003)
+scale = Vector2(0.34428582, 0.28055546)
+texture = ExtResource("10_70i5f")
+
+[node name="settings" type="TextureButton" parent="." unique_id=2044102024]
+offset_left = 400.0
+offset_top = 423.0
+offset_right = 765.0
+offset_bottom = 511.0
+texture_normal = ExtResource("5_g3eks")
+texture_hover = ExtResource("6_v86rl")
+ignore_texture_size = true
+stretch_mode = 4
+script = ExtResource("4_v86rl")
+
+[node name="Settings" type="Sprite2D" parent="settings" unique_id=946735826]
+position = Vector2(181.74994, 35)
+scale = Vector2(0.28917533, 0.2484849)
+texture = ExtResource("9_i6lef")
+
+[node name="play" type="TextureButton" parent="." unique_id=1089314784]
+offset_left = 400.0
+offset_top = 240.0
+offset_right = 765.0
+offset_bottom = 328.0
+texture_normal = ExtResource("5_g3eks")
+texture_hover = ExtResource("6_v86rl")
+ignore_texture_size = true
+stretch_mode = 4
+script = ExtResource("4_v86rl")
+
+[node name="Play" type="Sprite2D" parent="play" unique_id=149375493]
+position = Vector2(181.75, 43.75003)
+scale = Vector2(0.3212329, 0.3366668)
+texture = ExtResource("8_13sgg")
+
+[node name="X" type="Sprite2D" parent="." unique_id=1201046223]
+position = Vector2(574, 208)
+scale = Vector2(0.08886725, 0.09609372)
+texture = ExtResource("4_4hy44")
+
+[node name="cursor" parent="." unique_id=1746374477 instance=ExtResource("1_lti8b")]
+position = Vector2(346, 205)
+scale = Vector2(0.662665, 0.61550665)
+
+[node name="BadDreamMenu" type="AudioStreamPlayer" parent="." unique_id=1833497864]
+stream = ExtResource("4_ytr4m")
+autoplay = true

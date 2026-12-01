@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bole2jfoq7w3y"]
+
+[ext_resource type="PackedScene" uid="uid://dmck4bfgiix4d" path="res://scenes/CURSOR.tscn" id="1_ig7tw"]
+
+[node name="Node2D" type="Node2D" unique_id=425953354]
+
+[node name="Sprite2D" parent="." unique_id=1746374477 instance=ExtResource("1_ig7tw")]
+position = Vector2(16, 21)
+scale = Vector2(0.74305487, 0.7956349)

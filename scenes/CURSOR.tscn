@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dmck4bfgiix4d"]
+
+[ext_resource type="Texture2D" uid="uid://cqqa1118tq0a7" path="res://res/img/cursor.png" id="1_v8he0"]
+[ext_resource type="Script" uid="uid://ccmikswa3n08c" path="res://res/scripts/cursor.gd" id="2_v8he0"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1746374477]
+position = Vector2(1.9999924, 2.9999962)
+scale = Vector2(2.7870371, 2.5317464)
+texture = ExtResource("1_v8he0")
+script = ExtResource("2_v8he0")
